@@ -1,4 +1,4 @@
-# GENERADO por el pipeline de CD desde QuantumTechPE/qt-auth-service@418b72854bc9648499531aa8337937ffdc170d0f (cert). No editar a mano:
+# GENERADO por el pipeline de CD desde QuantumTechPE/qt-auth-service@08970c4939792b89f8549d8f870343abe5e60479 (cert). No editar a mano:
 # lo técnico se cambia en deploy/ del microservicio; la configuración, en qt-config.
 containerPort: 8080
 probes:
@@ -38,5 +38,5 @@ podDisruptionBudget:
   enabled: false
 image:
   repository: ghcr.io/quantumtechpe/qt-auth-service
-  digest: sha256:959297b3060f909cde3fabbd65eff09e663b76add2e0f1f15f8260992d57fe70
-  tag: v0.3.0-rc.2
+  digest: sha256:f152fb266bb9c3ff63582e1d02270142538b535aecc0beb1b998ae0c0a4d9582
+  tag: v0.3.0-rc.1
