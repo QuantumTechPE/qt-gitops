@@ -1,4 +1,4 @@
-# GENERADO por el pipeline de CD desde QuantumTechPE/qt-portal@23bab7a5b47fe3dc4ef9a52698b2c86e8bf437d9 (cert). No editar a mano:
+# GENERADO por el pipeline de CD desde QuantumTechPE/qt-portal@83179ed2ad39bf21cbfc5e6461cf54534c4cf127 (cert). No editar a mano:
 # lo técnico se cambia en deploy/ del microservicio; la configuración, en qt-config.
 containerPort: 8080
 probes:
@@ -14,9 +14,6 @@ ingress:
   path: /
 metrics:
   enabled: false
-observability:
-  tracing: false
-  grafana: false
 configFiles:
   mountPath: /usr/share/nginx/html/runtime
 replicaCount: 1
@@ -33,5 +30,5 @@ podDisruptionBudget:
   enabled: false
 image:
   repository: ghcr.io/quantumtechpe/qt-portal
-  digest: sha256:b6c1152e28becbde0eba15ef54de38f24702d2ba2dee41b655e5d26ffafc5cec
-  tag: v0.2.0-rc.3
+  digest: sha256:0e3b83bef9fa97f9d389ba93081a7e7530435516fbe4b2a8156b6f4bc60cd605
+  tag: v0.1.0-rc.1
